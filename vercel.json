@@ -26,6 +26,16 @@
       "source": "/pdf-merger/",
       "destination": "/pdf-merge/",
       "permanent": true
+    },
+    {
+      "source": "/guides/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/guides/:slug/",
+      "destination": "/blog/:slug/",
+      "permanent": true
     }
   ],
   "headers": [
